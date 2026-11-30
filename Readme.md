@@ -65,8 +65,14 @@ You can also remove a row from a table using the method **remove-item**
   
 # How to Install
 
+*As of now, this library has been added to quicklisp repository, make sure to update your dist with (ql:update-all-dists)*
+
 1: Clone the repository to your quicklisp's local-project folder 
 
 2: Use this to load the contents:
+
+`(ql:quickload "cl-docx")`
+
+3: Alternatively, you can directly install it through quicklisp:
 
 `(ql:quickload "cl-docx")`
