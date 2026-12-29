@@ -2,7 +2,7 @@
   :name "CL-DOCX"
   :description "Simple Reader and Writer library for Docx files in Common Lisp"
   :author "kagetora66 <roninofthepersia@gmail.com>"
-  :license "MIT"
+  :license "GPL-3"
   :serial t
   :components ((:file "package")
                (:file "docx"))
