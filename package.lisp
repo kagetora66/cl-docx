@@ -8,4 +8,6 @@
            #:get-all-texts
            #:get-all-tables
            #:get-rows
-           #:get-cells))
+           #:get-cells
+           #:add-row-copy
+           #:add-row-blank))
